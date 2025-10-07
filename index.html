@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DOM Event</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* Simple, basic styles */
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h1, h2 { margin: 8px 0; }
+    .buttons { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    button { padding: 8px 12px; cursor: pointer; }
+    .viewer { max-width: 480px; }
+    .viewer img { width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+    .controls { margin-top: 8px; }
+    .hint { font-size: 12px; color: #555; }
+  </style>
+  <script src="dom.js" defer></script>
+</head>
+<body>
+  <h1>DOM Events</h1>
+
+  <h2>Background Colors</h2>
+  <div class="buttons">
+    <button id="btnRed">red</button>
+    <button id="btnYellow">yellow</button>
+    <button id="btnGreen">green</button>
+    <button id="btnBlack">black</button>
+    <button id="btnRandom">random</button>
+  </div>
+
+  <!-- Image Viewer -->
+  <h2>Image Viewer</h2>
+  <div class="viewer">
+    <h3 id="imgTitle">Best Cities</h3>
+    <img id="photo" src="" alt="Slideshow image" />
+    <div class="controls">
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+</body>
+</html>
